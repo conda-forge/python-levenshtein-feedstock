@@ -2,7 +2,7 @@
 {% set camelName = "python-Levenshtein" %}
 {% set version = "0.28.0" %}
 {% set hash_val = "bc82fb336ddc11e6992eb72a9deb38f5ce26fcedf960f1aca293548b1fe28813" %}
-{% set python_min = "3.10" %}
+{% set python_min = "3.11" %}
 
 package:
   name: {{ name }}
@@ -46,6 +46,11 @@ about:
   license_file: LICENSE
   summary: Python extension for computing string edit distances and similarities.
   description: |
+    Deprecated: python-Levenshtein is only a compatibility alias that installs the levenshtein package,
+    and it will no longer be updated. Please install levenshtein directly instead:
+    ```
+    conda install -c conda-forge levenshtein
+    ```
     A Python extension written in C for fast computation of: Levenshtein (edit)
     distance and edit sequence manipulation; string similarity; approximate median
     strings, and generally string averaging; string sequence and set similarity.
